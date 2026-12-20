@@ -32,8 +32,9 @@ Construyo software, agentes de IA, infraestructura y automatización. Me especia
 
 - **Stack:** Python, FastAPI, React, TypeScript, FFmpeg y SQLite.
 - **Funciones:** ingesta de medios, procesamiento y exportación de clips, catálogo dinámico NVIDIA NIM y flujos de trabajo locales.
-- **Última versión estable publicada:** **v1.0.0 para macOS Apple Silicon (ARM64)** · [Release oficial](https://github.com/kerwilgil/snipra-video/releases/tag/v1.0.0) · [Descargar Snipra.app (ZIP)](https://github.com/kerwilgil/snipra-video/releases/download/v1.0.0/snipra-macos-1.0.0-arm64.zip) · [Verificar SHA-256](https://github.com/kerwilgil/snipra-video/releases/download/v1.0.0/SHA256SUMS).
+- **Última versión estable publicada:** **v1.0.0 para macOS Apple Silicon (ARM64) y Ubuntu 24.04 amd64** · [Release oficial](https://github.com/kerwilgil/snipra-video/releases/tag/v1.0.0) · [Descargar Snipra.app (ZIP)](https://github.com/kerwilgil/snipra-video/releases/download/v1.0.0/snipra-macos-1.0.0-arm64.zip) · [Verificar SHA-256](https://github.com/kerwilgil/snipra-video/releases/download/v1.0.0/SHA256SUMS).
 - **Instalación:** macOS 27.0 o superior, solo Apple Silicon; firma ad-hoc **sin notarización de Apple**, requiere autorización manual de Gatekeeper. Windows se utiliza desde el código fuente; sin build macOS Intel.
+- **Ubuntu 24.04 amd64:** [Descargar DEB](https://github.com/kerwilgil/snipra-video/releases/download/v1.0.0/snipra_1.0.0_amd64.deb) · [Verificar SHA-256](https://github.com/kerwilgil/snipra-video/releases/download/v1.0.0/snipra_1.0.0_amd64.deb.sha256).
 - **Proyecto y documentación:** [Repositorio y capturas](https://github.com/kerwilgil/snipra-video) · [Caso de estudio de IA](https://github.com/kerwilgil/snipra-video/blob/main/docs/AI_CASE_STUDY.md).
 
 ### 📡 [TRAZIP](https://github.com/kerwilgil/trazip-network)
@@ -41,9 +42,10 @@ Construyo software, agentes de IA, infraestructura y automatización. Me especia
 
 - **Stack:** Go, Wails, React y TypeScript.
 - **Funciones:** conectividad, PCAP/PCAPNG, DNS, BGP, OSINT y análisis SIP/RTP, según capacidades de la plataforma.
-- **Última versión estable:** **v1.0.0** · [Release oficial](https://github.com/kerwilgil/trazip-network/releases/tag/v1.0.0).
-- **Windows x64:** [Instalador Setup](https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-Setup.exe) · [Portable ZIP](https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-portable.zip).
-- **macOS Apple Silicon (ARM64):** [Descargar ZIP](https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-macos-1.0.0-arm64.zip) · distribución inicial sin notarización de Apple; requiere autorización manual de Gatekeeper. No hay versión Intel validada.
+- **Última versión estable:** **v1.1.0** · [Release oficial](https://github.com/kerwilgil/trazip-network/releases/tag/v1.1.0).
+- **Windows x64:** [Instalador Setup](https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-Setup.exe) · [Portable ZIP](https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-portable.zip) (contiene `TRAZIP.exe`; no se distribuye por separado).
+- **macOS Apple Silicon (ARM64):** [Descargar ZIP](https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-macos-1.1.0-arm64.zip) · distribución sin notarización de Apple; requiere autorización manual de Gatekeeper. No hay versión Intel validada.
+- **Ubuntu 24.04 amd64:** [Descargar DEB](https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/trazip_1.1.0_amd64.deb) · sin captura en vivo, escaneo Wi-Fi ni actualización automática.
 
 ### 🎵 [PlaylistAI](https://github.com/kerwilgil/PlaylistAI)
 **Generador y analizador de playlists para Spotify mediante IA.** Convierte ideas, estados de ánimo o conceptos en listas de reproducción con canciones verificadas contra el catálogo real.
